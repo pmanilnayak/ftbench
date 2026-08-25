@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FT Bench Rules & Regulations</title>
+
+https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css
+
+<style>
+
+:root{
+    --primary:#2563eb;
+    --secondary:#0f172a;
+    --success:#16a34a;
+    --danger:#dc2626;
+    --bg:#f8fafc;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:var(--bg);
+    color:#333;
+}
+
+.hero{
+    background:linear-gradient(135deg,#1e3a8a,#2563eb,#38bdf8);
+    color:white;
+    padding:70px 20px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.1rem;
+    opacity:.95;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:40px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:2rem;
+    color:#1e3a8a;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card i{
+    font-size:40px;
+    margin-bottom:15px;
+    color:var(--primary);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#0f172a;
+}
+
+.card ul{
+    padding-left:18px;
+    line-height:1.8;
+}
+
+.escalation{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    margin-bottom:40px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.flow{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-top:25px;
+}
+
+.person{
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+    color:white;
+    padding:20px 30px;
+    border-radius:15px;
+    font-weight:bold;
+    min-width:220px;
+    text-align:center;
+}
+
+.arrow{
+    font-size:28px;
+    color:#2563eb;
+}
+
+.contact{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+    border-radius:20px;
+    text-align:center;
+    padding:30px;
+    margin-top:40px;
+}
+
+.contact a{
+    color:#38bdf8;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
+
+.highlight{
+    color:var(--danger);
+    font-weight:bold;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2rem;
+}
+
+.arrow{
+    transform:rotate(90deg);
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<section class="hero">
+    <h1><i class="fa-solid fa-users"></i> FT Bench Portal</h1>
+    <p>Bench Rules, Regulations, Escalation Matrix & Responsibilities</p>
+</section>
+
+<div class="container">
+
+    <div class="escalation">
+
+        <h2 class="section-title">
+            Escalation Matrix
+        </h2>
+
+        <div class="flow">
+
+            <div class="person">
+                Anusaya Sahoo
+            </div>
+
+            <div class="arrow">
+                ➜
+            </div>
+
+            <div class="person">
+                Anil Kumar Nayak
+            </div>
+
+            <div class="arrow">
+                ➜
+            </div>
+
+            <div class="person">
+                Jayashree Pradhan
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+            <i class="fa-solid fa-user-check"></i>
+            <h3>Joining Bench</h3>
+
+            <ul>
+                <li>Meet Bench Management on next day after release.</li>
+                <li>Report to Bench Team immediately.</li>
+                <li>Follow all bench guidelines.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-file-user"></i>
+            <h3>CV Management</h3>
+
+            <ul>
+                <li>Update CV regularly.</li>
+                <li>Share latest CV to Bench Team.</li>
+                <li>Email updated CV immediately.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-envelope"></i>
+            <h3>Official Communication</h3>
+
+            <ul>
+                <li>Use official bench mailbox.</li>
+                <li>Respond promptly to emails.</li>
+                <li>Maintain professional communication.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-calendar-check"></i>
+            <h3>Daily Planner</h3>
+
+            <ul>
+                <li>Mandatory update before <span class="highlight">10:00 AM</span>.</li>
+                <li>Complete daily activity entries.</li>
+                <li>Keep status updated.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-clock"></i>
+            <h3>Work Timings</h3>
+
+            <ul>
+                <li>Login: 9:30 AM</li>
+                <li>Logout: 6:30 PM</li>
+                <li>Maintain regular availability.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-plane-departure"></i>
+            <h3>Leave Process</h3>
+
+            <ul>
+                <li>Apply leave in iShine.</li>
+                <li>Update Bench WhatsApp Group.</li>
+                <li>Inform manager in advance.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h3>Training & Interviews</h3>
+
+            <ul>
+                <li>Prepare for trainings.</li>
+                <li>Attend interviews.</li>
+          
